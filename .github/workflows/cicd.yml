@@ -1,0 +1,26 @@
+name: CICD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the Code
+        run: echo "cloning the code"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build usin Docker
+        run: echo "Building using Docker"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Running test Cases
+        run: echo "Testing the App"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying in the Machine
+        run: echo "Deploying the Code"
